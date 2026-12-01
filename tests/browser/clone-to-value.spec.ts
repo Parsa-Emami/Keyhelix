@@ -58,6 +58,10 @@ test.describe('C30: reference workflow from a clone', () => {
     await expect(page.getByText(new RegExp(`Wrote ${secretPath} version 1`))).toBeVisible();
     await expect(page.getByTestId(`secret-${secretPath}`)).toBeVisible();
     expect(await page.innerText('body')).not.toContain(SENTINEL);
+    if (process.env.PBE_CAPTURE_DIR) {
+      await page.setViewportSize({ width: 1440, height: 900 });
+      await page.screenshot({ path: `${process.env.PBE_CAPTURE_DIR}/keyhelix-vault.png`, fullPage: true, animations: 'disabled' });
+    }
 
     // 2. Reveal without a fresh step-up must fail closed and return no plaintext.
     await page.getByTestId(`reveal-btn-${secretPath}`).click();
