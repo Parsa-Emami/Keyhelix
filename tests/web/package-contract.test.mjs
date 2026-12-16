@@ -25,7 +25,11 @@ test('committed third-party notices exactly match the committed npm and provider
   const expected = renderNotices(values);
   assert.equal(actual, expected);
   const components = collectNpmComponents(values.lock);
-  assert.equal(components.length, 76);
+  const identity = (name, version) => JSON.stringify([name, version]);
+  const lockedIdentities = new Set(Object.entries(values.lock.packages)
+    .filter(([path]) => path)
+    .map(([path, entry]) => identity(path.split('node_modules/').at(-1), entry.version)));
+  assert.deepEqual(components.map(component => identity(component.name, component.version)).sort(), [...lockedIdentities].sort());
   assert.deepEqual(components.filter(component => component.scope === 'required').map(component => component.name).sort(), ['react', 'react-dom', 'scheduler']);
   assert.ok(components.every(component => ALLOWED_LICENSES.has(component.license)));
 });
