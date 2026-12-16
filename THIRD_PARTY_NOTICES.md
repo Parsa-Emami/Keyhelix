@@ -11,7 +11,7 @@ Project license: Apache-2.0. npm components: 76. Provider containers: 2.
 | Resource | Version | Declared license | Distribution |
 | --- | --- | --- | --- |
 | `@oxc-project/types` | 0.155.0 | MIT | build/test only; not distributed |
-| `@playwright/test` | 1.64.1 | Apache-2.0 | build/test only; not distributed |
+| `@playwright/test` | 1.66.0 | Apache-2.0 | build/test only; not distributed |
 | `@rolldown/binding-android-arm-eabi` | 1.2.15 | MIT | build/test only; not distributed |
 | `@rolldown/binding-android-arm64` | 1.2.15 | MIT | build/test only; not distributed |
 | `@rolldown/binding-darwin-arm64` | 1.2.15 | MIT | build/test only; not distributed |
@@ -74,8 +74,8 @@ Project license: Apache-2.0. npm components: 76. Provider containers: 2.
 | `nanoid` | 3.3.20 | MIT | build/test only; not distributed |
 | `picocolors` | 1.1.1 | ISC | build/test only; not distributed |
 | `picomatch` | 4.0.7 | MIT | build/test only; not distributed |
-| `playwright-core` | 1.64.1 | Apache-2.0 | build/test only; not distributed |
-| `playwright` | 1.64.1 | Apache-2.0 | build/test only; not distributed |
+| `playwright-core` | 1.66.0 | Apache-2.0 | build/test only; not distributed |
+| `playwright` | 1.66.0 | Apache-2.0 | build/test only; not distributed |
 | `postcss` | 8.5.32 | MIT | build/test only; not distributed |
 | `react-dom` | 19.3.1 | MIT | distributed runtime |
 | `react` | 19.3.1 | MIT | distributed runtime |
