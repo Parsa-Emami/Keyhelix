@@ -4,30 +4,31 @@ Generated from `package-lock.json`, `ops/providers.lock.json` and `docs/engineer
 Do not edit by hand; run `npm run notices`. This inventory is not a replacement for the license texts
 included with a release artifact under `notices/licenses/`.
 
-Project license: Apache-2.0. npm components: 76. Provider containers: 2.
+Project license: Apache-2.0. npm components: 78. Provider containers: 2.
 
 ## npm packages
 
 | Resource | Version | Declared license | Distribution |
 | --- | --- | --- | --- |
-| `@oxc-project/types` | 0.155.0 | MIT | build/test only; not distributed |
+| `@oxc-project/types` | 0.161.0 | MIT | build/test only; not distributed |
 | `@playwright/test` | 1.64.1 | Apache-2.0 | build/test only; not distributed |
-| `@rolldown/binding-android-arm-eabi` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-android-arm64` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-darwin-arm64` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-darwin-x64` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-freebsd-x64` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-linux-arm-gnueabihf` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-linux-arm64-gnu` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-linux-arm64-musl` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-linux-ppc64-gnu` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-linux-s390x-gnu` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-linux-x64-gnu` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-linux-x64-musl` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-openharmony-arm64` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-win32-arm64-msvc` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/binding-win32-x64-msvc` | 1.2.15 | MIT | build/test only; not distributed |
-| `@rolldown/pluginutils` | 1.0.1 | MIT | build/test only; not distributed |
+| `@rolldown/binding-android-arm-eabi` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-android-arm64` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-darwin-arm64` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-darwin-x64` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-freebsd-x64` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-linux-arm-gnueabihf` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-linux-arm64-gnu` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-linux-arm64-musl` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-linux-ppc64-gnu` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-linux-s390x-gnu` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-linux-x64-gnu` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-linux-x64-musl` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-openharmony-arm64` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-wasm32-wasi` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-win32-arm64-msvc` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/binding-win32-x64-msvc` | 1.4.0 | MIT | build/test only; not distributed |
+| `@rolldown/pluginutils` | 1.1.2 | MIT | build/test only; not distributed |
 | `@types/react-dom` | 19.3.0 | MIT | build/test only; not distributed |
 | `@types/react` | 19.3.0 | MIT | build/test only; not distributed |
 | `@typescript/typescript-aix-ppc64` | 7.0.2 | Apache-2.0 | build/test only; not distributed |
@@ -72,20 +73,21 @@ Project license: Apache-2.0. npm components: 76. Provider containers: 2.
 | `lightningcss-win32-x64-msvc` | 1.33.0 | MPL-2.0 | build/test only; not distributed |
 | `lightningcss` | 1.33.0 | MPL-2.0 | build/test only; not distributed |
 | `nanoid` | 3.3.20 | MIT | build/test only; not distributed |
+| `napi-windows-process-start-time` | 0.1.0 | MIT | build/test only; not distributed |
 | `picocolors` | 1.1.1 | ISC | build/test only; not distributed |
 | `picomatch` | 4.0.7 | MIT | build/test only; not distributed |
 | `playwright-core` | 1.64.1 | Apache-2.0 | build/test only; not distributed |
 | `playwright` | 1.64.1 | Apache-2.0 | build/test only; not distributed |
-| `postcss` | 8.5.32 | MIT | build/test only; not distributed |
+| `postcss` | 8.5.35 | MIT | build/test only; not distributed |
 | `react-dom` | 19.3.1 | MIT | distributed runtime |
 | `react` | 19.3.1 | MIT | distributed runtime |
 | `require-from-string` | 2.0.2 | MIT | build/test only; not distributed |
-| `rolldown` | 1.2.15 | MIT | build/test only; not distributed |
+| `rolldown` | 1.4.0 | MIT | build/test only; not distributed |
 | `scheduler` | 0.28.0 | MIT | distributed runtime |
-| `source-map-js` | 1.2.2 | BSD-3-Clause | build/test only; not distributed |
+| `source-map-js` | 1.3.0 | BSD-3-Clause | build/test only; not distributed |
 | `tinyglobby` | 0.2.17 | MIT | build/test only; not distributed |
 | `typescript` | 7.0.2 | Apache-2.0 | build/test only; not distributed |
-| `vite` | 8.3.4 | MIT | build/test only; not distributed |
+| `vite` | 8.4.2 | MIT | build/test only; not distributed |
 
 ## Provider containers
 
@@ -109,4 +111,4 @@ These services are pulled by the operator from pinned immutable digests. Their i
 
 KeyHelix source is Apache-2.0. OpenBao and Keycloak keep their upstream licenses and are not relicensed or repackaged by this project. No unknown or restricted required resource is accepted by the packaging gate.
 
-License summary: Apache-2.0=25, BSD-3-Clause=2, ISC=1, MIT=36, MPL-2.0=12.
+License summary: Apache-2.0=25, BSD-3-Clause=2, ISC=1, MIT=38, MPL-2.0=12.
